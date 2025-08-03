@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const grpAngrams = (str) => {
+        const map = new Map();
+        str.forEach(str => {
+            const key = str.split('').sort().join('');
+            if (!map.has(key)) {
+                map.set(key, []);
+            }
+            map.get(key).push(str);
+        });
+        const input = ['eat', 'tea', 'tan', 'ate', 'nat', 'bat'];
+        const output = grpAngrams(input);
+        console.log(output);
+    }
+</script>
+</html>

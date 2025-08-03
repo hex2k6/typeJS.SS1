@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const mergeAndSort = (arr1, arr2) => {
+        if (!Array.isArray(arr1) || !Array.isArray(arr2)) {
+            return "Invalid input";
+        }
+        const mergedArray = [...arr1, ...arr2];
+        return mergedArray.sort((a, b) => a - b);
+    }
+</script>
+</html>
